@@ -17,15 +17,32 @@ namespace uygulama1_1
             InitializeComponent();
         }
 
-        private void Button1_Click(object sender, EventArgs e)
+        private void Button2_Click(object sender, EventArgs e)
         {
-            pictureBox1.Show();
-            label1.Text = "linux görseli açıldı";
+
+            pictureBox2.Show();
+            label2.Text = "REsim yüklendi";
         }
 
-        private void CheckBox1_CheckedChanged(object sender, EventArgs e)
+        private void CheckBox2_CheckedChanged(object sender, EventArgs e)
         {
-            pictureBox1.Hide();
+            pictureBox2.Hide();
         }
+
+
+
+        private void Button3_Click_1(object sender, EventArgs e)
+        {
+            myList.Items.Add(mesajTxt.Text);
+            mesajTxt.Text = "";
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            MessageBox.Show("Program başlatılıyor");
+        }
+
+
     }
 }
